@@ -1,0 +1,52 @@
+{
+  "manifest_version": 1,
+  "name": "NapCat QQ 工具集",
+  "version": "1.5.1",
+  "description": "把 NapCat HTTP API 封装为可供 MaiBot 调用的常用 QQ 工具，并支持在 WebUI 中按工具启用或关闭。",
+  "author": {
+    "name": "mmr233",
+    "url": "https://github.com/mmr233"
+  },
+  "license": "MIT",
+  "homepage_url": "https://github.com/mmr233/napcat_qq_tools_plugin",
+  "repository_url": "https://github.com/mmr233/napcat_qq_tools_plugin",
+  "host_application": {
+    "min_version": "0.12.0"
+  },
+  "keywords": [
+    "napcat",
+    "qq",
+    "tool",
+    "webui",
+    "http"
+  ],
+  "categories": [
+    "Utility Tools",
+    "External Integration"
+  ],
+  "default_locale": "zh-CN",
+  "plugin_info": {
+    "is_built_in": false,
+    "plugin_type": "toolbox",
+    "components": [],
+    "features": [
+      "NapCat HTTP 常用接口封装",
+      "查询类、消息类、群管理类工具",
+      "图片发送与戳一戳工具",
+      "文件、语音与群 AI 语音发送工具",
+      "好友申请与加群请求处理工具",
+      "群名片与群名称管理工具",
+      "群历史消息与好友历史消息工具",
+      "群文件浏览、上传、删除与下载链接工具",
+      "私聊文件上传与下载链接工具",
+      "最近联系人与已读标记工具",
+      "群公告与群文件移动/重命名/转存工具",
+      "退群、专属头衔与精华消息工具",
+      "账号状态、好友备注与个性签名工具",
+      "群/私聊合并转发消息工具",
+      "支持自动使用当前 QQ 群聊上下文",
+      "支持 WebUI 单独开关每个工具"
+    ]
+  },
+  "id": "mmr233.NapCatQQToolsPlugin"
+}
